@@ -1,11 +1,9 @@
-# Once a week: the OpenVR interface versions in every tag of Valve's SDK (github.com/ValveSoftware/openvr) against
+# Started by hand: the OpenVR interface versions in every tag of Valve's SDK (github.com/ValveSoftware/openvr) against
 # tests/conformance/interfaces.txt. Fails on anything new (a version not listed, or a newer tag still shipping one); the
 # log says what, and how to update the list (scripts/openvr_inventory.py --write).
 name: OpenVR inventory
 
 on:
-  schedule:
-    - cron: '17 4 * * 1'
   workflow_dispatch:
 
 permissions:
